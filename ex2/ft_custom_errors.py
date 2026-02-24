@@ -21,7 +21,7 @@ class WaterError(GardenError):
 
     def __str__(self) -> str:
         return f"Caught a WaterError: {self.message}"
-    
+
 
 def test_plant_error() -> str:
     try:
@@ -60,6 +60,7 @@ def test_errors() -> None:
     test_garden_error()
     print()
     print("All custom errors types work correctly!")
+
 
 if __name__ == "__main__":
     test_errors()

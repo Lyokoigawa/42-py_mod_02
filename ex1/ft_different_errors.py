@@ -26,7 +26,7 @@ def garden_operations(test: int) -> None:
             test = 2 / 0
         except (ValueError, KeyError, ZeroDivisionError, FileNotFoundError):
             return "Caught an error, but program still continues!"
-        
+
 
 def test_error_types() -> None:
     print("=== Garden Error Types Demo ===")
